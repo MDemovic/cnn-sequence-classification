@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+generator.py
+evaluate.py
+eval_easy.json
+eval_hard.json
+eval_hard.json.gz
