@@ -1,7 +1,5 @@
 # Dilated CNN for Pulse Sequence Classification
 
-Academic project by Martin Demovič for Machine Learning 2 — Homework Variant A.
-
 ## Overview
 
 This project distinguishes regular and irregular gaps between pulses in noisy binary sequences using a compact one-dimensional convolutional neural network (CNN). Regular signals may include jitter and missing or extra pulses; the harder evaluation also includes variable-length sequences and intermittent irregularities.
@@ -66,5 +64,3 @@ Training overwrites `model.pth`; back it up first if you want to retain the subm
 ## Attribution and publication
 
 Original task, starter code, generator, evaluation script and evaluation datasets: [usamec/ml2 — hw1a](https://github.com/usamec/ml2/tree/master/hw1a). The submitted `model.py` and `train.py` are modifications of that starter code, not wholly independent implementations.
-
-The upstream repository did not declare a license when checked. Original support files and datasets are not bundled and are excluded from Git by default; the helper retrieves them locally from the course repository. Confirm course policy and permission to publish the modified starter code and report before making this repository public. No license is asserted for the course materials.
